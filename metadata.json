@@ -1,0 +1,6 @@
+{
+  "name": "Kasih Safitri — Portofolio DKV & Studio Prompt Website",
+  "description": "Portofolio kreatif Desain Komunikasi Visual dan generator prompt website siap pakai milik Kasih Safitri, siswi SMKN 4 PPU yang gemar memasak dan menyanyi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
